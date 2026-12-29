@@ -1,0 +1,15 @@
+# Fisiere generate de Arduino IDE / PlatformIO
+build/
+.pio/
+*.elf
+*.hex
+*.bin
+
+# Setari de editor
+.vscode/
+.idea/
+
+# Fisiere de sistem
+Thumbs.db
+desktop.ini
+.DS_Store
