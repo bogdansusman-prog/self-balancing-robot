@@ -2,7 +2,7 @@
 
 Un robot pe două roți care se ține singur în echilibru, ca un pendul inversat. Record: **~20 de secunde** de echilibru (18,4 s înregistrat de „cutia neagră” din cod).
 
-[![Robotul în acțiune](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Robotul în acțiune](https://img.youtube.com/vi/O-108kupK_g/hqdefault.jpg)](https://youtube.com/shorts/O-108kupK_g)
 
 **Autor:** Susman Bogdan · 🇬🇧 [English version](README.md)
 

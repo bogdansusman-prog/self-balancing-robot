@@ -2,7 +2,7 @@
 
 A two-wheeled robot that keeps itself upright, like an inverted pendulum. Record: **~20 seconds** of balance (18.4 s logged by the “black box” built into the code).
 
-[![The robot in action](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![The robot in action](https://img.youtube.com/vi/O-108kupK_g/hqdefault.jpg)](https://youtube.com/shorts/O-108kupK_g)
 
 **Author:** Susman Bogdan · 🇷🇴 [Versiunea în română](README.ro.md)
 
