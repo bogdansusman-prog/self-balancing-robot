@@ -4,7 +4,7 @@ A two-wheeled robot that keeps itself upright, like an inverted pendulum. Record
 
 [![The robot in action](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-**Author:** Susman Bogdan, group 30234 · 🇷🇴 [Versiunea în română](README.ro.md)
+**Author:** Susman Bogdan · 🇷🇴 [Versiunea în română](README.ro.md)
 
 > Project for the PMP course, Faculty of Computers. Based on the idea of [Arduino Two-Wheel Self-Balancing Robot](https://projecthub.arduino.cc/mircemk/arduino-two-weel-self-balancing-robot-edef61) (mircemk); the chassis and the code are my own.
 

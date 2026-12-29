@@ -4,7 +4,7 @@ Un robot pe două roți care se ține singur în echilibru, ca un pendul inversa
 
 [![Robotul în acțiune](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-**Autor:** Susman Bogdan, grupa 30234 · 🇬🇧 [English version](README.md)
+**Autor:** Susman Bogdan · 🇬🇧 [English version](README.md)
 
 > Proiect pentru disciplina PMP, Facultatea de Calculatoare. Pornește de la ideea [Arduino Two-Wheel Self-Balancing Robot](https://projecthub.arduino.cc/mircemk/arduino-two-weel-self-balancing-robot-edef61) (mircemk); șasiul și codul sunt proprii.
 
